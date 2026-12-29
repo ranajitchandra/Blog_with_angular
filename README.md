@@ -1,4 +1,4 @@
-# Dynamic blog web app frontend with angular application
+# Dynamic blog web app frontend with angular applicatio
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.22.
 
